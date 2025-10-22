@@ -13,7 +13,7 @@
 
 **Responsibilities:** Creating new features, refactoring current features, and writing unit tests. Accessibility-focused bug fixing and feature implementation.
 
-**Technologies:** Angular v19, TypeScript, SCSS, JetBrains WebStorm, Bitbucket, Karma, Angular Material
+**Technologies:** Angular v19, TypeScript, SCSS, JetBrains WebStorm, Bitbucket, Karma, Angular Material, Github Copilot
 
 **Team:** Frontend (7), working in parallel with other teams
 
